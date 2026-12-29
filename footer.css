@@ -1,0 +1,95 @@
+/* Compiled from scss/_footer.scss */
+.footer {
+  background: #232536;
+  color: #fff;
+  padding: 56px 0 32px;
+}
+
+.footer__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 46px;
+}
+
+.footer__nav {
+  display: flex;
+  gap: 26px;
+}
+
+.footer__nav a {
+  font-size: 14px;
+  color: #eee;
+}
+
+.footer__nav a:hover {
+  color: #ffd050;
+}
+
+.newsletter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  background: #2e3040;
+  padding: 48px 54px;
+  margin-bottom: 44px;
+}
+
+.newsletter h2 {
+  max-width: 480px;
+  font-size: 28px;
+  line-height: 1.35;
+  margin: 0;
+}
+
+.newsletter__form {
+  display: flex;
+  gap: 16px;
+  flex: 1;
+  max-width: 520px;
+}
+
+.newsletter__form input {
+  min-width: 0;
+  flex: 1;
+  border: 1px solid #4c4d5a;
+  background: transparent;
+  color: #fff;
+  padding: 0 20px;
+  height: 56px;
+  outline: none;
+}
+
+.newsletter__form input:focus {
+  border-color: #ffd050;
+}
+
+.newsletter__form .button {
+  flex-shrink: 0;
+}
+
+.footer__bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #a7a8b1;
+  font-size: 13px;
+}
+
+.footer__bottom p {
+  margin: 0;
+  line-height: 1.8;
+}
+
+.footer__bottom .socials {
+  color: #a7a8b1;
+}
+
+.footer__bottom p a {
+  transition: color .2s;
+}
+
+.footer__bottom p a:hover {
+  color: #ffd050;
+}

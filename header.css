@@ -1,0 +1,42 @@
+/* Compiled from scss/_header.scss */
+.header {
+  height: 84px;
+  background: #232536;
+  color: #fff;
+  position: relative;
+  z-index: 10;
+}
+
+.header__inner, .nav, .header__logo {
+  display: flex;
+  align-items: center;
+}
+
+.header__inner {
+  height: 100%;
+  justify-content: space-between;
+}
+
+.header__logo {
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: -.8px;
+}
+
+.nav {
+  gap: 28px;
+  height: 100%;
+}
+
+.nav__link {
+  font-size: 14px;
+  transition: color .25s;
+}
+
+.nav__link:hover, .nav__link--active {
+  color: #ffd050;
+}
+
+.header__toggle {
+  display: none;
+}
